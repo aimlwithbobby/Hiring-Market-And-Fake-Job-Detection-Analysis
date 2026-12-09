@@ -2,8 +2,6 @@
 .env
 
 # ── Model artifacts (large binary files) ──
-*.pkl
-models/
 outputs/
 
 # ── Python cache ──
