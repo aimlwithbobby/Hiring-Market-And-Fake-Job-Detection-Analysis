@@ -12,7 +12,7 @@
  
 <p>An end-to-end SQL analytics and machine learning project that scores job postings for fraud risk and summarizes fraud patterns across the hiring market.</p>
  
-<p><a href="https://Hiring-Market-And-Fake-Job-Detection-Analysis-2026.streamlit.app/">Live demo</a></p>
+<p><a href="https://Hiring-Market-And-Fake-Job-Detection-Analysis.streamlit.app/">Live Project Link</a></p>
  
 </div>
  
